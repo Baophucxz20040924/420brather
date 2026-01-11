@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Danh sách phòng</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>Danh sách phòng</h1>
+
+<form method="POST" action="/rooms/create">
+  <input name="name" placeholder="Tên phòng" required>
+  <button type="submit">Tạo phòng</button>
+</form>
+
+<ul class="room-list">
+  <% rooms.forEach(room => { %>
+    <li class="card">
+      <b><%= room.name %></b><br>
+      Chủ phòng: <%= room.ownerName %><br>
+
+      <% if (!room.isOpen) { %>
+        <span class="closed">Phòng đóng</span>
+      <% } else if (room.users.length >= room.maxUsers) { %>
+        <span class="full">Phòng đầy</span>
+      <% } else { %>
+        <span class="open">Đang mở</span>
+      <% } %>
+
+      <div class="actions">
+        <% if (room.isOpen && room.users.length < room.maxUsers) { %>
+          <form action="/rooms/<%= room._id %>/chat" method="GET">
+            <button class="btn join" type="submit">Vào phòng</button>
+          </form>
+        <% } %>
+
+        <% if (room.owner.toString() === user._id.toString()) { %>
+          <form action="/rooms/toggle/<%= room._id %>" method="GET">
+            <button class="btn toggle" type="submit">Mở / Đóng</button>
+          </form>
+
+          <form action="/rooms/delete/<%= room._id %>" method="GET"
+                onsubmit="return confirm('Xóa phòng?')">
+            <button class="btn delete" type="submit">Xóa</button>
+          </form>
+        <% } %>
+      </div>
+    </li>
+  <% }) %>
+</ul>
+
+</body>
+</html>

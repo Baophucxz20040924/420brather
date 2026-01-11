@@ -1,0 +1,105 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.title {
+  text-align: center;
+}
+
+.create-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.room-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin: 0 0 5px;
+}
+
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.open { background: #d4edda; color: #155724; }
+.full { background: #fff3cd; color: #856404; }
+.closed { background: #f8d7da; color: #721c24; }
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary { background: #007bff; }
+.success { background: #28a745; }
+.warning { background: #ffc107; color: #000; }
+.danger  { background: #dc3545; }
+
+.btn:hover {
+  opacity: 0.85;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.actions form {
+  margin: 0;
+}
+
+.btn {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: white;
+  font-size: 13px;
+}
+
+.join { background: #28a745; }
+.toggle { background: #ffc107; color: black; }
+.delete { background: #dc3545; }
+
+.btn:hover {
+  opacity: 0.85;
+}
+

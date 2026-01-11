@@ -1,0 +1,23 @@
+{
+  "name": "phong420",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "express-ejs-layouts": "^2.5.1",
+    "express-session": "^1.18.2",
+    "mongoose": "^9.1.1",
+    "nodemon": "^3.1.11",
+    "socket.io": "^4.8.3"
+  },
+  "keywords": [],
+  "type": "commonjs"
+}

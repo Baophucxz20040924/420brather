@@ -1,0 +1,122 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 0;
+}
+
+.main-layout {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 60px;
+}
+
+/* ===== CHAT ===== */
+.chat-box {
+  width: 400px;
+  height: 500px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-title {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.messages {
+  flex: 1;
+  list-style: none;
+  padding: 10px;
+  overflow-y: auto;
+  border-bottom: 1px solid #ddd;
+}
+
+.message {
+  background: #e4e6eb;
+  padding: 6px 10px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  max-width: 80%;
+}
+
+.chat-form {
+  display: flex;
+  padding: 10px;
+  gap: 8px;
+}
+
+.chat-form input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.chat-form button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #0084ff;
+  color: white;
+  cursor: pointer;
+}
+
+/* ===== WALLET ===== */
+.wallet-box {
+  position: fixed;
+  top: 10px;
+  right: 15px;
+  background: #1e1e1e;
+  color: #ffd700;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+/* ===== BLACKJACK ===== */
+.blackjack-box {
+  width: 260px;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.blackjack-box h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.blackjack-box input {
+  width: 80px;
+  padding: 4px;
+  margin-right: 6px;
+}
+
+.blackjack-box button {
+  padding: 5px 10px;
+  margin: 4px 2px;
+  border: none;
+  border-radius: 5px;
+  background: #28a745;
+  color: white;
+  cursor: pointer;
+}
+
+.blackjack-box button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}
+
+#bjResult {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+}
